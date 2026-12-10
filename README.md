@@ -1,3 +1,3 @@
-# copyflare
+# rainmove
 
-Copyflare tanıtım sayfası yönlendirmesi: https://copyflare-3a4.pages.dev/
+RainMove tanıtım sayfası yönlendirmesi: https://rainmove.pages.dev/
